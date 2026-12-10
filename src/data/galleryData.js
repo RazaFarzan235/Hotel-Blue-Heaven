@@ -1,5 +1,6 @@
 import receptionHero from '../assets/images/reception-hero.jpg';
 import lobbyLounge from '../assets/images/lobby-lounge.jpg';
+import hotelCorridor from '../assets/images/hotel-corridor.jpg';
 import roomStandard from '../assets/images/room-standard.jpg';
 import roomPremium from '../assets/images/room-premium.jpg';
 import roomSeating from '../assets/images/room-seating.jpg';
@@ -29,6 +30,14 @@ export const galleryData = {
       src: lobbyLounge,
       alt: 'Guest waiting lounge with royal blue sofa and warm ambient lighting',
       title: 'Guest Lounge',
+      category: 'Reception & Lobby',
+      span: '',
+    },
+    {
+      id: 'gal-corridor',
+      src: hotelCorridor,
+      alt: 'Hotel Blue Heaven marble entrance hallway with warm recessed ceiling lights and wood paneling',
+      title: 'Entrance Corridor',
       category: 'Reception & Lobby',
       span: '',
     },

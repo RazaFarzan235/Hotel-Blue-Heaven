@@ -1,5 +1,5 @@
 import roomStandard from '../assets/images/room-standard.jpg';
-import roomDeluxe from '../assets/images/room-deluxe.jpg';
+import roomSeating from '../assets/images/room-seating.jpg';
 import roomPremium from '../assets/images/room-premium.jpg';
 
 /**
@@ -36,8 +36,8 @@ export const roomsData = {
       categoryLabel: 'Spacious Retreat',
       description:
         'Thoughtfully arranged for extended comfort with warm wall paneling, a dedicated seating corner, climate control, and an attached private bathroom. Enquire with our team for full room details.',
-      image: roomDeluxe,
-      imageAlt: 'Deluxe Room at Hotel Blue Heaven with air conditioning, television, and seating',
+      image: roomSeating,
+      imageAlt: 'Deluxe Room at Hotel Blue Heaven with double bed, air conditioning, and upholstered seating',
       highlights: [
         { icon: 'Wind', label: 'Air Conditioning' },
         { icon: 'Tv', label: 'Flat-Screen TV' },

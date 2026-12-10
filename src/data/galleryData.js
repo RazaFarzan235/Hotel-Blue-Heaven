@@ -1,7 +1,6 @@
 import receptionHero from '../assets/images/reception-hero.jpg';
 import lobbyLounge from '../assets/images/lobby-lounge.jpg';
 import roomStandard from '../assets/images/room-standard.jpg';
-import roomDeluxe from '../assets/images/room-deluxe.jpg';
 import roomPremium from '../assets/images/room-premium.jpg';
 import roomSeating from '../assets/images/room-seating.jpg';
 import roomBed from '../assets/images/room-bed.jpg';
@@ -31,14 +30,6 @@ export const galleryData = {
       alt: 'Guest waiting lounge with royal blue sofa and warm ambient lighting',
       title: 'Guest Lounge',
       category: 'Reception & Lobby',
-      span: '',
-    },
-    {
-      id: 'gal-room-wide',
-      src: roomDeluxe,
-      alt: 'Guest room featuring double bed, air conditioning, television, and seating',
-      title: 'Spacious Guest Room',
-      category: 'Guest Rooms',
       span: '',
     },
     {
